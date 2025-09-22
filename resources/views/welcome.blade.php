@@ -31,6 +31,16 @@
                             Dashboard
                         </a>
                     @else
+                        <a href="{{ route('google.redirect') }}"
+                            class="inline-flex items-center gap-3 px-5 py-1.5 dark:text-[#EDEDEC] border-[#19140035] hover:border-[#1915014a] border text-[#1b1b18] dark:border-[#3E3E3A] dark:hover:border-[#62605b] rounded-sm text-sm leading-normal">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 48 48">
+                                <path fill="#4285F4" d="M24 9.5c3.9 0 6.6 1.7 8.1 3.1l5.9-5.9C34.7 3.2 29.8 1 24 1 14.9 1 7.2 6.6 3.7 14.2l6.9 5.3C12.3 14.5 17.6 9.5 24 9.5z"/>
+                                <path fill="#34A853" d="M46.5 24.5c0-1.5-.1-2.9-.4-4.3H24v8.1h12.6c-.5 2.7-2 5-4.1 6.6l6.4 5c3.7-3.4 5.6-8.5 5.6-15.4z"/>
+                                <path fill="#FBBC05" d="M10.6 28.7c-.6-1.7-.9-3.4-.9-5.2s.3-3.6.9-5.2l-6.9-5.3C2.4 16.2 1.5 20 1.5 23.5s.9 7.3 2.2 10.5l6.9-5.3z"/>
+                                <path fill="#EA4335" d="M24 46c5.8 0 10.7-1.9 14.3-5.2l-6.4-5c-2.1 1.5-4.7 2.4-7.9 2.4-6.4 0-11.7-4.9-13.5-11.4l-6.9 5.3C7.2 41.4 14.9 46 24 46z"/>
+                            </svg>
+                            Sign in with Google
+                        </a>
                         <a
                             href="{{ route('login') }}"
                             class="inline-block px-5 py-1.5 dark:text-[#EDEDEC] text-[#1b1b18] border border-transparent hover:border-[#19140035] dark:hover:border-[#3E3E3A] rounded-sm text-sm leading-normal"
