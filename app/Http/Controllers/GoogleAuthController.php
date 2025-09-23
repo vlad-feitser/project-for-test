@@ -41,6 +41,8 @@ class GoogleAuthController extends Controller
                 'avatar'            => $googleUser->getAvatar(),
                 'google_refresh_token' => $googleUser->refreshToken ?? null,
             ]);
+
+            $user->assignRole('user');
         } else {
             $user->forceFill([
                 'provider'            => 'google',
