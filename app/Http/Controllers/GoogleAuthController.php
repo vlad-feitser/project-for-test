@@ -40,6 +40,7 @@ class GoogleAuthController extends Controller
                 'provider_id'       => $googleUser->getId(),
                 'avatar'            => $googleUser->getAvatar(),
                 'google_refresh_token' => $googleUser->refreshToken ?? null,
+                'last_login'        => now(),
             ]);
 
             $user->assignRole('user');
@@ -49,6 +50,7 @@ class GoogleAuthController extends Controller
                 'provider_id'         => $googleUser->getId(),
                 'avatar'              => $googleUser->getAvatar(),
                 'google_refresh_token'=> $googleUser->refreshToken ?? $user->google_refresh_token,
+                'last_login'          => now(),
             ])->save();
         }
 

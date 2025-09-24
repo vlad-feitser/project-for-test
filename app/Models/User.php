@@ -18,16 +18,7 @@ class User extends Authenticatable
      *
      * @var list<string>
      */
-    protected $fillable = [
-        'name',
-        'email',
-        'password',
-        'email_verified_at',
-        'provider',
-        'provider_id',
-        'avatar',
-        'google_refresh_token',
-    ];
+    protected $guarded = [];
 
     /**
      * The attributes that should be hidden for serialization.
@@ -49,6 +40,13 @@ class User extends Authenticatable
         return [
             'email_verified_at' => 'datetime',
             'password' => 'hashed',
+            'last_login' => 'datetime'
         ];
+    }
+
+
+    public function getRoleAttribute()
+    {
+        return $this->getRoleNames()->first();
     }
 }
